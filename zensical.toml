@@ -65,7 +65,8 @@ nav = [
   { "碎碎念" = [
     "journals/index.md",
     "journals/21-year.md",
-    "journals/insightful-sayings.md"
+    "journals/insightful-sayings.md",
+    "journals/paper-dreams/paper-dreams.md"
   ]},
   { "目前想做的事" = "todo.md" },
   {"Zensical Docs" = [
